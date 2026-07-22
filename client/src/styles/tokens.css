@@ -1,0 +1,50 @@
+/*
+ * DXC-inspired design tokens. Qualitative palette derived from dxc.com's public
+ * marketing site (deep navy, electric-blue accent, white/charcoal neutrals,
+ * minimal radius, pill buttons) — not sourced from any internal DXC spec.
+ * See .claude/skills/dxc-ui-redesign/SKILL.md for the full design system.
+ */
+:root {
+  /* Brand navy — sidebar, headings, high-emphasis surfaces */
+  --dxc-navy-900: #0a1a35;
+  --dxc-navy-800: #102a4c;
+  --dxc-navy-700: #163a63;
+
+  /* Electric blue accent — links, active states, CTAs, focus rings */
+  --dxc-blue-600: #0072ce;
+  --dxc-blue-400: #00b8ff;
+
+  /* Neutrals */
+  --dxc-white: #ffffff;
+  --dxc-bg: #f7f9fc;
+  --dxc-border: #e3e7ed;
+  --dxc-charcoal-900: #1a1f29;
+  --dxc-charcoal-600: #56606f;
+
+  /* Status semantics — kept close to this app's existing meaning */
+  --dxc-success: #16a34a; --dxc-success-bg: #dcfce7;
+  --dxc-warning: #d97706; --dxc-warning-bg: #fef3c7;
+  --dxc-danger:  #dc2626; --dxc-danger-bg:  #fee2e2;
+  --dxc-info:    #0072ce; --dxc-info-bg: #e0f2fe;
+
+  /* Spacing scale — consistent layout rhythm across the whole app */
+  --dxc-space-1: 4px;  --dxc-space-2: 8px;  --dxc-space-3: 12px;
+  --dxc-space-4: 16px; --dxc-space-5: 24px; --dxc-space-6: 32px;
+  --dxc-space-7: 48px; --dxc-space-8: 64px;
+
+  /* Radius — near-square cards/inputs, fully round only for pill buttons */
+  --dxc-radius-sm: 2px; --dxc-radius-md: 4px; --dxc-radius-pill: 999px;
+
+  /* Elevation */
+  --dxc-shadow-sm: 0 1px 2px rgba(10, 26, 53, 0.06);
+  --dxc-shadow-md: 0 4px 12px rgba(10, 26, 53, 0.08);
+  --dxc-shadow-lg: 0 12px 32px rgba(10, 26, 53, 0.14);
+
+  /* Typography */
+  --dxc-font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --dxc-text-xs: 0.75rem;  --dxc-text-sm: 0.875rem;  --dxc-text-base: 1rem;
+  --dxc-text-lg: 1.125rem; --dxc-text-xl: 1.5rem;    --dxc-text-2xl: 1.875rem; --dxc-text-3xl: 2.25rem;
+
+  /* Sidebar geometry */
+  --dxc-sidebar-width: 240px;
+}

@@ -226,31 +226,31 @@ export default {
 
 <style scoped>
 .page-header {
-  margin-bottom: 1.5rem;
+  margin-bottom: var(--dxc-space-5);
 }
 
 .page-header h2 {
-  margin-bottom: 0.25rem;
+  margin-bottom: var(--dxc-space-1);
 }
 
 .page-header p {
-  color: #64748b;
-  font-size: 0.875rem;
+  color: var(--dxc-charcoal-600);
+  font-size: var(--dxc-text-sm);
 }
 
 .card-header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 1.5rem;
-  padding: 1.25rem 1.5rem;
-  border-bottom: 1px solid #e2e8f0;
+  gap: var(--dxc-space-5);
+  padding: var(--dxc-space-5);
+  border-bottom: 1px solid var(--dxc-border);
 }
 
 .card-title {
-  font-size: 1rem;
+  font-size: var(--dxc-text-base);
   font-weight: 600;
-  color: #0f172a;
+  color: var(--dxc-charcoal-900);
   margin: 0;
 }
 
@@ -263,53 +263,55 @@ export default {
 
 .search-icon {
   position: absolute;
-  left: 0.75rem;
+  left: var(--dxc-space-3);
   width: 18px;
   height: 18px;
-  color: #94a3b8;
+  color: var(--dxc-charcoal-600);
   pointer-events: none;
 }
 
 .search-input {
   width: 100%;
-  padding: 0.5rem 2.5rem 0.5rem 2.5rem;
-  border: 1px solid #cbd5e1;
-  border-radius: 8px;
-  font-size: 0.875rem;
-  color: #0f172a;
-  background: #f8fafc;
+  /* Horizontal padding sized to clear the icon/clear-button overlays, not layout rhythm */
+  padding: var(--dxc-space-2) 2.5rem;
+  border: 1px solid var(--dxc-border);
+  border-radius: var(--dxc-radius-md);
+  font-size: var(--dxc-text-sm);
+  color: var(--dxc-charcoal-900);
+  background: var(--dxc-bg);
   transition: all 0.2s;
 }
 
 .search-input:focus {
   outline: none;
-  border-color: #3b82f6;
-  background: white;
-  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+  border-color: var(--dxc-blue-600);
+  background: var(--dxc-white);
+  /* Focus ring derived from --dxc-blue-600 (#0072ce) at 10% alpha; no rgba() form of a CSS var */
+  box-shadow: 0 0 0 3px rgba(0, 114, 206, 0.1);
 }
 
 .search-input::placeholder {
-  color: #94a3b8;
+  color: var(--dxc-charcoal-600);
 }
 
 .clear-search {
   position: absolute;
-  right: 0.5rem;
+  right: var(--dxc-space-2);
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 0.25rem;
+  padding: var(--dxc-space-1);
   background: transparent;
   border: none;
-  border-radius: 4px;
-  color: #94a3b8;
+  border-radius: var(--dxc-radius-md);
+  color: var(--dxc-charcoal-600);
   cursor: pointer;
   transition: all 0.2s;
 }
 
 .clear-search:hover {
-  background: #e2e8f0;
-  color: #64748b;
+  background: var(--dxc-border);
+  color: var(--dxc-charcoal-600);
 }
 
 .clear-search svg {
@@ -319,13 +321,13 @@ export default {
 
 .loading,
 .error {
-  padding: 2rem;
+  padding: var(--dxc-space-6);
   text-align: center;
-  color: #64748b;
+  color: var(--dxc-charcoal-600);
 }
 
 .error {
-  color: #ef4444;
+  color: var(--dxc-danger);
 }
 
 .clickable-row {
@@ -334,6 +336,6 @@ export default {
 }
 
 .clickable-row:hover {
-  background: #eff6ff !important;
+  background: var(--dxc-info-bg) !important;
 }
 </style>

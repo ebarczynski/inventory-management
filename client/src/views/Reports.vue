@@ -322,21 +322,21 @@ export default {
 }
 
 .card {
-  background: white;
-  border-radius: 12px;
-  padding: 1.5rem;
-  margin-bottom: 1.5rem;
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  background: var(--dxc-white);
+  border-radius: var(--dxc-radius-md);
+  padding: var(--dxc-space-5);
+  margin-bottom: var(--dxc-space-5);
+  box-shadow: var(--dxc-shadow-sm);
 }
 
 .card-header {
-  margin-bottom: 1.5rem;
+  margin-bottom: var(--dxc-space-5);
 }
 
 .card-title {
-  font-size: 1.25rem;
+  font-size: var(--dxc-text-lg);
   font-weight: 600;
-  color: #0f172a;
+  color: var(--dxc-charcoal-900);
   margin: 0;
 }
 
@@ -346,25 +346,25 @@ export default {
 }
 
 .reports-table th {
-  background: #f8fafc;
-  padding: 0.75rem;
+  background: var(--dxc-bg);
+  padding: var(--dxc-space-3);
   text-align: left;
   font-weight: 600;
-  color: #64748b;
-  border-bottom: 2px solid #e2e8f0;
+  color: var(--dxc-charcoal-600);
+  border-bottom: 2px solid var(--dxc-border);
 }
 
 .reports-table td {
-  padding: 0.75rem;
-  border-bottom: 1px solid #e2e8f0;
+  padding: var(--dxc-space-3);
+  border-bottom: 1px solid var(--dxc-border);
 }
 
 .reports-table tr:hover {
-  background: #f8fafc;
+  background: var(--dxc-bg);
 }
 
 .chart-container {
-  padding: 2rem 1rem;
+  padding: var(--dxc-space-6) var(--dxc-space-4);
   min-height: 300px;
 }
 
@@ -373,7 +373,7 @@ export default {
   align-items: flex-end;
   justify-content: space-around;
   height: 250px;
-  gap: 0.5rem;
+  gap: var(--dxc-space-2);
 }
 
 .bar-wrapper {
@@ -393,96 +393,96 @@ export default {
 
 .bar {
   width: 100%;
-  background: linear-gradient(to top, #3b82f6, #60a5fa);
-  border-radius: 4px 4px 0 0;
+  background: linear-gradient(to top, var(--dxc-blue-600), var(--dxc-blue-400));
+  border-radius: var(--dxc-radius-md) var(--dxc-radius-md) 0 0;
   transition: all 0.3s;
   cursor: pointer;
 }
 
+/* Darker navy->blue gradient on hover, staying inside the token palette */
 .bar:hover {
-  background: linear-gradient(to top, #2563eb, #3b82f6);
+  background: linear-gradient(to top, var(--dxc-navy-700), var(--dxc-blue-600));
 }
 
 .bar-label {
-  margin-top: 0.5rem;
-  font-size: 0.75rem;
-  color: #64748b;
+  margin-top: var(--dxc-space-5);
+  font-size: var(--dxc-text-xs);
+  color: var(--dxc-charcoal-600);
   text-align: center;
   transform: rotate(-45deg);
   white-space: nowrap;
-  margin-top: 1.5rem;
 }
 
 .stats-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  gap: 1rem;
-  margin-top: 1.5rem;
+  gap: var(--dxc-space-4);
+  margin-top: var(--dxc-space-5);
 }
 
 .stat-card {
-  background: white;
-  border-radius: 12px;
-  padding: 1.5rem;
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
-  border-left: 4px solid #3b82f6;
+  background: var(--dxc-white);
+  border-radius: var(--dxc-radius-md);
+  padding: var(--dxc-space-5);
+  box-shadow: var(--dxc-shadow-sm);
+  border-left: 4px solid var(--dxc-blue-600);
 }
 
 .stat-label {
-  font-size: 0.875rem;
-  color: #64748b;
-  margin-bottom: 0.5rem;
+  font-size: var(--dxc-text-sm);
+  color: var(--dxc-charcoal-600);
+  margin-bottom: var(--dxc-space-2);
 }
 
 .stat-value {
-  font-size: 1.875rem;
+  font-size: var(--dxc-text-2xl);
   font-weight: 700;
-  color: #0f172a;
+  color: var(--dxc-charcoal-900);
 }
 
 .badge {
-  padding: 0.25rem 0.75rem;
-  border-radius: 9999px;
-  font-size: 0.875rem;
+  padding: var(--dxc-space-1) var(--dxc-space-3);
+  border-radius: var(--dxc-radius-pill);
+  font-size: var(--dxc-text-sm);
   font-weight: 500;
 }
 
 .badge.success {
-  background: #dcfce7;
-  color: #166534;
+  background: var(--dxc-success-bg);
+  color: var(--dxc-success);
 }
 
 .badge.warning {
-  background: #fef3c7;
-  color: #92400e;
+  background: var(--dxc-warning-bg);
+  color: var(--dxc-warning);
 }
 
 .badge.danger {
-  background: #fee2e2;
-  color: #991b1b;
+  background: var(--dxc-danger-bg);
+  color: var(--dxc-danger);
 }
 
 .positive-change {
-  color: #16a34a;
+  color: var(--dxc-success);
   font-weight: 600;
 }
 
 .negative-change {
-  color: #dc2626;
+  color: var(--dxc-danger);
   font-weight: 600;
 }
 
 .loading {
   text-align: center;
-  padding: 3rem;
-  color: #64748b;
+  padding: var(--dxc-space-7);
+  color: var(--dxc-charcoal-600);
 }
 
 .error {
-  background: #fee2e2;
-  color: #991b1b;
-  padding: 1rem;
-  border-radius: 8px;
-  margin: 1rem 0;
+  background: var(--dxc-danger-bg);
+  color: var(--dxc-danger);
+  padding: var(--dxc-space-4);
+  border-radius: var(--dxc-radius-md);
+  margin: var(--dxc-space-4) 0;
 }
 </style>
