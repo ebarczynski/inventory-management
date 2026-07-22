@@ -130,18 +130,19 @@ const formatDate = (dateString) => {
   left: 0;
   right: 0;
   bottom: 0;
-  background: rgba(0, 0, 0, 0.5);
+  /* Overlay tinted with --dxc-navy-900 (#0a1a35); no rgba() form of a CSS var */
+  background: rgba(10, 26, 53, 0.5);
   display: flex;
   align-items: center;
   justify-content: center;
   z-index: 2000;
-  padding: 1rem;
+  padding: var(--dxc-space-4);
 }
 
 .modal-container {
-  background: white;
-  border-radius: 12px;
-  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+  background: var(--dxc-white);
+  border-radius: var(--dxc-radius-md);
+  box-shadow: var(--dxc-shadow-lg);
   max-width: 700px;
   width: 100%;
   max-height: 90vh;
@@ -154,59 +155,60 @@ const formatDate = (dateString) => {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 1.5rem;
-  border-bottom: 1px solid #e2e8f0;
+  padding: var(--dxc-space-5);
+  border-bottom: 1px solid var(--dxc-border);
 }
 
 .modal-title {
-  font-size: 1.25rem;
+  font-size: var(--dxc-text-lg);
   font-weight: 700;
-  color: #0f172a;
+  color: var(--dxc-charcoal-900);
   letter-spacing: -0.025em;
 }
 
 .close-button {
   background: none;
   border: none;
-  color: #64748b;
+  color: var(--dxc-charcoal-600);
   cursor: pointer;
-  padding: 0.5rem;
+  padding: var(--dxc-space-2);
   display: flex;
   align-items: center;
   justify-content: center;
-  border-radius: 6px;
+  border-radius: var(--dxc-radius-sm);
   transition: all 0.15s ease;
 }
 
 .close-button:hover {
-  background: #f1f5f9;
-  color: #0f172a;
+  background: var(--dxc-bg);
+  color: var(--dxc-charcoal-900);
 }
 
 .modal-body {
   flex: 1;
   overflow-y: auto;
-  padding: 2rem;
+  padding: var(--dxc-space-6);
 }
 
 .shortage-header {
   display: flex;
   align-items: center;
-  gap: 1.25rem;
-  padding-bottom: 1.5rem;
-  border-bottom: 1px solid #e2e8f0;
-  margin-bottom: 1.5rem;
+  gap: var(--dxc-space-5);
+  padding-bottom: var(--dxc-space-5);
+  border-bottom: 1px solid var(--dxc-border);
+  margin-bottom: var(--dxc-space-5);
 }
 
 .shortage-icon {
   width: 64px;
   height: 64px;
-  background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
-  border-radius: 12px;
+  /* Original two-stop red gradient flattened to the single danger token */
+  background: var(--dxc-danger);
+  border-radius: var(--dxc-radius-md);
   display: flex;
   align-items: center;
   justify-content: center;
-  color: white;
+  color: var(--dxc-white);
   flex-shrink: 0;
 }
 
@@ -216,22 +218,22 @@ const formatDate = (dateString) => {
 }
 
 .item-name {
-  font-size: 1.5rem;
+  font-size: var(--dxc-text-xl);
   font-weight: 700;
-  color: #0f172a;
-  margin: 0 0 0.5rem 0;
+  color: var(--dxc-charcoal-900);
+  margin: 0 0 var(--dxc-space-2) 0;
 }
 
 .item-sku {
-  font-size: 0.875rem;
-  color: #64748b;
+  font-size: var(--dxc-text-sm);
+  color: var(--dxc-charcoal-600);
   font-family: 'Monaco', 'Courier New', monospace;
 }
 
 .priority-badge {
-  padding: 0.5rem 1rem;
-  border-radius: 6px;
-  font-size: 0.875rem;
+  padding: var(--dxc-space-2) var(--dxc-space-4);
+  border-radius: var(--dxc-radius-sm);
+  font-size: var(--dxc-text-sm);
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.025em;
@@ -239,122 +241,122 @@ const formatDate = (dateString) => {
 }
 
 .priority-badge.high {
-  background: #fecaca;
-  color: #991b1b;
+  background: var(--dxc-danger-bg);
+  color: var(--dxc-danger);
 }
 
 .priority-badge.medium {
-  background: #fed7aa;
-  color: #92400e;
+  background: var(--dxc-warning-bg);
+  color: var(--dxc-warning);
 }
 
 .priority-badge.low {
-  background: #dbeafe;
-  color: #1e40af;
+  background: var(--dxc-info-bg);
+  color: var(--dxc-info);
 }
 
 .shortage-summary {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 1rem;
-  margin-bottom: 2rem;
+  gap: var(--dxc-space-4);
+  margin-bottom: var(--dxc-space-6);
 }
 
 .summary-card {
-  padding: 1.25rem;
-  border-radius: 10px;
+  padding: var(--dxc-space-5);
+  border-radius: var(--dxc-radius-md);
   border: 2px solid;
 }
 
 .summary-card.danger {
-  border-color: #fecaca;
-  background: #fef2f2;
+  border-color: var(--dxc-danger);
+  background: var(--dxc-danger-bg);
 }
 
 .summary-card.warning {
-  border-color: #fed7aa;
-  background: #fffbeb;
+  border-color: var(--dxc-warning);
+  background: var(--dxc-warning-bg);
 }
 
 .summary-label {
-  font-size: 0.813rem;
+  font-size: var(--dxc-text-xs);
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.05em;
-  color: #64748b;
-  margin-bottom: 0.5rem;
+  color: var(--dxc-charcoal-600);
+  margin-bottom: var(--dxc-space-2);
 }
 
 .summary-value {
-  font-size: 1.875rem;
+  font-size: var(--dxc-text-2xl);
   font-weight: 700;
-  color: #0f172a;
+  color: var(--dxc-charcoal-900);
 }
 
 .summary-card.danger .summary-value {
-  color: #dc2626;
+  color: var(--dxc-danger);
 }
 
 .summary-card.warning .summary-value {
-  color: #f59e0b;
+  color: var(--dxc-warning);
 }
 
 .info-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-  gap: 1.5rem;
+  gap: var(--dxc-space-5);
 }
 
 .info-item {
   display: flex;
   flex-direction: column;
-  gap: 0.5rem;
+  gap: var(--dxc-space-2);
 }
 
 .info-label {
-  font-size: 0.813rem;
+  font-size: var(--dxc-text-xs);
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.05em;
-  color: #64748b;
+  color: var(--dxc-charcoal-600);
 }
 
 .info-value {
-  font-size: 0.938rem;
-  color: #0f172a;
+  font-size: var(--dxc-text-sm);
+  color: var(--dxc-charcoal-900);
   font-weight: 500;
 }
 
 .info-value.order-id,
 .info-value.sku {
   font-family: 'Monaco', 'Courier New', monospace;
-  color: #2563eb;
+  color: var(--dxc-blue-600);
 }
 
 .modal-footer {
-  padding: 1.5rem;
-  border-top: 1px solid #e2e8f0;
+  padding: var(--dxc-space-5);
+  border-top: 1px solid var(--dxc-border);
   display: flex;
   justify-content: flex-end;
-  gap: 0.75rem;
+  gap: var(--dxc-space-3);
 }
 
 .btn-secondary {
-  padding: 0.625rem 1.25rem;
-  background: #f1f5f9;
-  border: 1px solid #e2e8f0;
-  border-radius: 8px;
+  padding: var(--dxc-space-3) var(--dxc-space-5);
+  background: var(--dxc-bg);
+  border: 1px solid var(--dxc-border);
+  border-radius: var(--dxc-radius-pill);
   font-weight: 500;
-  font-size: 0.875rem;
-  color: #334155;
+  font-size: var(--dxc-text-sm);
+  color: var(--dxc-charcoal-600);
   cursor: pointer;
   transition: all 0.15s ease;
   font-family: inherit;
 }
 
 .btn-secondary:hover {
-  background: #e2e8f0;
-  border-color: #cbd5e1;
+  background: var(--dxc-border);
+  border-color: var(--dxc-border);
 }
 
 /* Modal transition animations */

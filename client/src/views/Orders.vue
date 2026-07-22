@@ -210,7 +210,7 @@ export default {
 
 .items-summary {
   cursor: pointer;
-  color: #3b82f6;
+  color: var(--dxc-blue-600);
   font-weight: 500;
   list-style: none;
   user-select: none;
@@ -224,8 +224,8 @@ export default {
 .items-summary::before {
   content: '▶';
   display: inline-block;
-  margin-right: 0.375rem;
-  font-size: 0.75rem;
+  margin-right: var(--dxc-space-2);
+  font-size: var(--dxc-text-xs);
   transition: transform 0.2s;
 }
 
@@ -233,8 +233,9 @@ export default {
   transform: rotate(90deg);
 }
 
+/* Darker navy on hover instead of a lighter blue tint, to stay inside the token palette */
 .items-summary:hover {
-  color: #2563eb;
+  color: var(--dxc-navy-700);
   text-decoration: underline;
 }
 
@@ -243,12 +244,12 @@ export default {
   position: absolute;
   top: 100%;
   left: 0;
-  margin-top: 0.5rem;
-  background: white;
-  border: 1px solid #e2e8f0;
-  border-radius: 8px;
-  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
-  padding: 0.75rem;
+  margin-top: var(--dxc-space-2);
+  background: var(--dxc-white);
+  border: 1px solid var(--dxc-border);
+  border-radius: var(--dxc-radius-md);
+  box-shadow: var(--dxc-shadow-md);
+  padding: var(--dxc-space-3);
   z-index: 10;
   min-width: 300px;
   max-width: 400px;
@@ -257,9 +258,9 @@ export default {
 .item-entry {
   display: flex;
   flex-direction: column;
-  gap: 0.25rem;
-  padding: 0.5rem;
-  border-bottom: 1px solid #f1f5f9;
+  gap: var(--dxc-space-1);
+  padding: var(--dxc-space-2);
+  border-bottom: 1px solid var(--dxc-border);
 }
 
 .item-entry:last-child {
@@ -267,13 +268,13 @@ export default {
 }
 
 .item-name {
-  font-size: 0.875rem;
+  font-size: var(--dxc-text-sm);
   font-weight: 500;
-  color: #0f172a;
+  color: var(--dxc-charcoal-900);
 }
 
 .item-meta {
-  font-size: 0.813rem;
-  color: #64748b;
+  font-size: var(--dxc-text-xs);
+  color: var(--dxc-charcoal-600);
 }
 </style>
